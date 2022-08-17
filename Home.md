@@ -11,7 +11,7 @@ it, it's probably not worth trying any of this yet, sorry.*
 
 ## Hardware
 
-The device is [ESP32-WROVER-E](https://www.espressif.com/en/products/modules?id=ESP32) based. Likely to be the 8MB of flash variant (df via API reports 7MB, which includes a bunch of the clock faces shipped in the app bundle (~5.1MB), firmware is 1.4MB)
+The device is [ESP32-WROVER-E](https://www.espressif.com/en/products/modules?id=ESP32) based. Likely to be the 16MB of flash variant (/cfg when configuring the network shows "Flash size: 16777216").
 
 [More details](Hardware).
 
@@ -23,7 +23,9 @@ When the device is on your network, assuming you know the IP address (which you 
 
 Note that you'll need to add `/cfg` on the end of the URL - if you try just `http://[IP]` you will get a plain text message in the browser window stating: `Not found: /` (it looks like they haven't set up a redirect or landing page for the root). Similarly, once you are in the web config page, if you click on HOME in the top left, it will try to take you back to '/', which will still not be found.
 
-You can use the web config UI to reconfigure the wifi, upload a new firmware image, or restart the device remotely. Some people report that `/cfg` doesn't work for them -- the HTTP API below works, but everything under `/cfg` results in a 404, it is possible after initial configuration the config UI may be disabled, we don't yet know exactly how that process works.
+You can use the web config UI to reconfigure the wifi, upload a new firmware image, or restart the device remotely. Some people report that `/cfg` doesn't work for them -- the HTTP API below works, but everything under `/cfg` results in a 404, it is possible after initial configuration the config UI may be disabled, we don't yet know exactly how that process works (it's possible that updating the device via serial will in some cases disable the web config UI).
+
+The web config UI will also let you configure a static IP address, as well as DNS settings, which other configuration methods (via the official app) won't let you do. (If you don't want to install the app at all you can configure via connecting to the built-in AP, configure your network details, download the default config (`/api/file/download?path=/config.json`, then upload the config via the HTTP API over your own network.)
 
 ## YouTube subscriber counter app
 
