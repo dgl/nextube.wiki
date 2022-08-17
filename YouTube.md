@@ -1,3 +1,5 @@
+[Imported by @dgl, thanks to @andypiper for the coctent]
+
 One of the included "apps" for the Nextube is a YouTube subscriber counter, which can be configured via the desktop app.
 
 Unfortunately: I couldn't get it to work, out of the box.
