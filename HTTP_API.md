@@ -1,5 +1,3 @@
-# HTTP API
-
 Various endpoints under `/api/`. If you send the wrong method (e.g. GET when
 POST is expected) you get a 404.
 
