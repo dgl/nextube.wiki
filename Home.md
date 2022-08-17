@@ -84,3 +84,5 @@ curl -d '' http://$nextube/api/reset
 1 is very low brightness, 0 turns off the LCD entirely.
 
 You can also switch off the backlight by changing the value of `backlight_onoff` from "ON" to "OFF" (and vice versa) using the same method.
+
+You can combine these changes into a single jq command, for example: `jq '.lcd_brightness = 1 | .backlight_onoff = "OFF"' config.json` (or just upload different versions of the config file).
