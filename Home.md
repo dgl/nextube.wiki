@@ -25,7 +25,7 @@ You can use the web config UI to reconfigure the wifi, upload a new firmware ima
 
 ## YouTube subscriber counter app
 
-[Notes](youtube.md)
+See [YouTube]()
 
 ## HTTP API
 
