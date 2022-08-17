@@ -1,4 +1,4 @@
-[Imported by @dgl, thanks to @andypiper for the content]
+[Imported by @dgl, thanks to @andypiper for the original content]
 
 One of the included "apps" for the Nextube is a YouTube subscriber counter, which can be configured via the desktop app.
 
@@ -20,3 +20,5 @@ I used curl commands to do the upload and reset:
 ```shell
 curl -F file=@nextube-config-new.json 'http://[IP-addr]/api/file/upload?path=/config.json' && curl -d '' 'http://[IP-addr]/api/reset'
 ```
+
+From tcpdumping the device, it requests this data every 10 minutes (also NTP and weather, although the YouTube requests are offset around 1:30 after those two). So you'll use 6 * 24 = 144 requests/day for a single device. I think we know where their quota went!
