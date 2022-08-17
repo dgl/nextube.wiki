@@ -13,6 +13,8 @@ it, it's probably not worth trying any of this yet, sorry.*
 
 The device is ESP32-WROVER-E based. Likely to be the 8MB of flash variant (df via API reports 7MB, which includes a bunch of the clock faces shipped in the app bundle (~5.1MB), firmware is 1.4MB)
 
+[More details](Hardware).
+
 ## Web config UI
 
 When the device is on your network, assuming you know the IP address (which you may have got from your router, a network scan, or from the web UI when you first connected and set it up) - it should be accessible via plain HTTP (not HTTPS)
