@@ -10,8 +10,8 @@ I *did* eventually get it to work by following the steps below:
 
 `https://www.googleapis.com/youtube/v3/channels?part=statistics&id=CHANNELIDkey=APIKEY>`
 
-- downloaded the `config.json` file from my Nextube, and found that it contains a `youtube_key` value. Tested this, and it has exceeded a call quota limit.
-- created a new project on Google dev console and grabbed a key with access to the [YouTube API](https://console.cloud.google.com/apis/api/youtube.googleapis.com) (this is locked down to only having access to the [YouTube Data API](https://developers.google.com/youtube/v3/docs/?apix=true))
+- downloaded the `config.json` file from my Nextube, and found that it contains a `youtube_key` value. Tested this, and it has exceeded a call quota limit. Basically, out of the box it looks like all of the Nextubes are using the same API key, which runs out of calls for the day fairly quickly.
+- created a new project on Google cloud console and grabbed a key with access to the [YouTube API](https://console.cloud.google.com/apis/api/youtube.googleapis.com) (I set this to be locked down to only having access to the [YouTube Data API](https://developers.google.com/youtube/v3/docs/?apix=true))
 - the desktop app wants a "Channel ID". This is *not* the name / URL for the channel, but an internal ID. I got mine from the URL of my logged-in YouTube channel dashboard.
 - replaced the API key in `config.json`, uploaded, reset, switched over to the YouTube display, waited a few moments, and it now shows subs.
 
