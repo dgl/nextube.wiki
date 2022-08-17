@@ -25,7 +25,7 @@ Note that you'll need to add `/cfg` on the end of the URL - if you try just `htt
 
 You can use the web config UI to reconfigure the wifi, upload a new firmware image, or restart the device remotely. Some people report that `/cfg` doesn't work for them -- the HTTP API below works, but everything under `/cfg` results in a 404, it is possible after initial configuration the config UI may be disabled, we don't yet know exactly how that process works (it's possible that updating the device via serial will in some cases disable the web config UI).
 
-The web config UI will also let you configure a static IP address, as well as DNS settings, which other configuration methods (via the official app) won't let you do. (If you don't want to install the app at all you can configure via connecting to the built-in AP, configure your network details, download the default config (`/api/file/download?path=/config.json`, then upload the config via the HTTP API over your own network.)
+The web config UI will also let you configure a static IP address, as well as DNS settings, which other configuration methods (via the official app) won't let you do. (If you don't want to install the app at all you can configure via connecting to the built-in AP, configure your network details, [download the default config](HTTP_API#file-management), then upload the config via the HTTP API over your own network.)
 
 ## YouTube subscriber counter app
 
