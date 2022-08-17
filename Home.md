@@ -52,7 +52,7 @@ check).
 
 These are some very rough scripts that use the HTTP API.
 
-* [number-print.sh](number-print.sh)
+* [number-print.sh](https://github.com/dgl/nextube/blob/main/number-print.sh)
 
 Run this in a directory of Nextube formatted numbers (0.jpg, 1.jpg, ...,
 blank.jpg) and it will update the first gallery to be the given up to 6 digit
