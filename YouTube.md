@@ -1,4 +1,4 @@
-[Imported by @dgl, thanks to @andypiper for the coctent]
+[Imported by @dgl, thanks to @andypiper for the content]
 
 One of the included "apps" for the Nextube is a YouTube subscriber counter, which can be configured via the desktop app.
 
