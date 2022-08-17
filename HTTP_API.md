@@ -38,6 +38,12 @@ curl http://$nextube/api/hardwareVersion
 {"status": "OK", "version": "v1.32.0"}
 ```
 
+#### Getting versions
+
+You can also use a web browser to get the versions easily:
+
+![A screenshot showing two browser windows, one displaying 10.1.102.3/api/hardwareVersion and the other 10.1.102.3/api/firmwareVersion](https://github.com/dgl/nextube/blob/main/images/versions.png)
+
 ### File management
 
 File management is used to access the config (`/config.json`) as well as
