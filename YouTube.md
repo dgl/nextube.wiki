@@ -22,3 +22,14 @@ curl -F file=@nextube-config-new.json 'http://[IP-addr]/api/file/upload?path=/co
 ```
 
 From tcpdumping the device, it requests this data every 10 minutes (also NTP and weather, although the YouTube requests are offset around 1:30 after those two). So you'll use 6 * 24 = 144 requests/day for a single device. I think we know where their quota went!
+
+It seems the device does not check the certificate at all, I pointed it to a random HTTPS server under my control via forwarding port 443 on my router to it, it made the request fine (i.e. not checking the names on the certificate).
+
+Request was as follows:
+
+```
+GET /youtube/v3/channels?part=statistics&id=<id>&key=<key> HTTP/1.1
+host: www.googleapis.com
+user-agent: ESP32HTTPClient
+accept-encoding: identity;q=1,chunked;q=0.1,*;q=0
+```
