@@ -21,6 +21,8 @@ I used curl commands to do the upload and reset:
 curl -F file=@nextube-config-new.json 'http://[IP-addr]/api/file/upload?path=/config.json' && curl -d '' 'http://[IP-addr]/api/reset'
 ```
 
+## Implementation details
+
 From tcpdumping the device, it requests this data every 10 minutes (also NTP and weather, although the YouTube requests are offset around 1:30 after those two). So you'll use 6 * 24 = 144 requests/day for a single device. I think we know where their quota went!
 
 It seems the device does not check the certificate at all, I pointed it to a random HTTPS server under my control via forwarding port 443 on my router to it, it made the request fine (i.e. not checking the names on the certificate).
