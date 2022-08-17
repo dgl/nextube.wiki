@@ -29,7 +29,7 @@ See [YouTube](YouTube).
 
 ## HTTP API
 
-See [HTTP API](HTTP API).
+See [HTTP API](HTTP_API).
 
 ## Serial API
 
