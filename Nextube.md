@@ -1,5 +1,3 @@
-# Nextube
-
 Nextube is a [Kickstarter](https://www.kickstarter.com/projects/rotrics/nextube-a-retro-nixie-clock-inspired-modern-display) and [Indiegogo](https://www.indiegogo.com/projects/nextube-retro-nixie-clock-inspired-modern-display) project to make a Nixie tube style clock.
 
 There are some promises from Rotrics (the people behind the hardware) to release proper development tools, but
