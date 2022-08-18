@@ -3,7 +3,7 @@ Nextube is a [Kickstarter](https://www.kickstarter.com/projects/rotrics/nextube-
 There are some promises from Rotrics (the people behind the hardware) to release proper development tools, but
 these are some notes on how the API works until that is here; for general
 community information see the [Facebook
-group](https://www.facebook.com/groups/197056519103446). In particular there's a great "Community User Guide" available there in the Files section that is _far far better_ than what you will find on the Rotrics site.
+group](https://www.facebook.com/groups/197056519103446). In particular, there's a great _Community User Guide_ available there in the **[Files](https://www.facebook.com/groups/197056519103446/files/docs)** section and [an off-Facebook copy](https://omnimedianw.com/nextube/Nextube_Community_User_Guide.pdf) that is _far far better_ than what you will find on the Rotrics site.
 
 *The below are some unofficial notes. Using any of this can probably void your
 warranty, or at least make it difficult to support you, if you don't understand
